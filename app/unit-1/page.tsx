@@ -128,6 +128,43 @@ export default function UnitOne() {
   </div>
   </div>
 </div>
+
+<section className="references-section">
+  <h2 className="unit1-heading">sources</h2>
+
+  <ul className="references-list">
+    <li>
+      <a
+        href="https://parrotpedia.com/the-complete-guide-to-parrot-minerals-from-calcium-to-trace-elements/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        The Complete Guide to Parrot Minerals: From Calcium to Trace Elements
+        — ParrotPedia
+      </a>
+    </li>
+
+    <li>
+      <a
+        href="https://petlywise.com/birds/african-grey-parrot/african-grey-parrot-feeding-nutrition"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        African Grey Parrot Diet: Complete Nutrition Guide — PetlyWise
+      </a>
+    </li>
+
+    <li>
+      <a
+        href="https://parrotexpert.com/african-grey-parrot-diet/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        African Grey Parrot Diet and Nutrition in Captivity and Wild — Parrot Expert
+      </a>
+    </li>
+  </ul>
+</section>
     </>
   );
 }

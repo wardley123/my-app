@@ -25,6 +25,8 @@ export default function Navbar() {
         <Link href="/unit-1">Unit 1</Link>
         <Link href="/unit-2">Unit 2</Link>
         <Link href="/unit-3">Unit 3</Link>
+        <Link href="/unit-4">Unit 4</Link>
+        
     </div>
     
     </nav>
