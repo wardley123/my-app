@@ -179,7 +179,7 @@ export default function UnitThreePage() {
 
             <div className="inheritance-card">
 
-              <h3>Traits for survival</h3>
+              <h3>Learned Traits</h3>
 
               <Image
                 src="/images/talking.jpg"
@@ -190,9 +190,13 @@ export default function UnitThreePage() {
               />
 
               <p>
-                With the ability to mimic sounds, they can mimic predators like eagles to keep rodents and other pests out of their territory.
-                 They can even mimic the environment, like rain patterns in a rainforest, to blend in. 
-                 Finally, they can use their vocal skills to warn the flock of danger with a warning call.
+                Learned traits develop through experience,
+                observation, and interaction with the
+                environment.
+
+                For example, an African Grey may learn
+                to imitate human speech, household noises,
+                and sounds produced by other animals.
               </p>
 
             </div>
