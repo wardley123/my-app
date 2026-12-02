@@ -67,7 +67,6 @@ export default function UnitOne() {
         African grey parrots are prone to calcium deficiency because their species requires more calcium for their dense bones. 
         That's why they can’t just have a seed-based diet; seeds are low in calcium, and they get their calcium from the veggies mentioned above. 
         Additionally, parrots should get vitamin D, since it helps the intestine absorb calcium. They also eat small insects like ants, termites, and caterpillars for a source of protein. 
-         They may also eat insects such as ants, termites, and caterpillars for protein.
       </p>
 
 
