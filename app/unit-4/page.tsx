@@ -13,7 +13,7 @@ export default function UnitFourPage() {
         </h1>
 
 
-        {/* 01 - Population Size and Density */}
+       
         <section className="population-section">
           <h2>Population Size & Density</h2>
 
@@ -26,7 +26,7 @@ export default function UnitFourPage() {
           
         </section>
 
-        {/* 02 - Conservation and Allies */}
+       
         <section className="conservation-section">
           <h2>Conservation & Allies</h2>
 
@@ -50,6 +50,8 @@ export default function UnitFourPage() {
               <p>
                 Local communities can participate in wildlife
                 monitoring, education, and forest protection.
+                These organization includes, The African Conservation Foundation, 
+                Parrots international, and the worlds Parrot trust just to name a few
               </p>
             </div>
 
@@ -64,7 +66,6 @@ export default function UnitFourPage() {
           </div>
         </section>
 
-        {/* 03 - Long-Term Effects */}
         <section className="longterm-section">
           <h2>Long-Term Effects</h2>
 
@@ -77,7 +78,6 @@ export default function UnitFourPage() {
 
         </section>
 
-        {/* 04 - Food Web and Energy */}
         <section className="foodweb-section">
           <h2>Food Web Role</h2>
 
@@ -127,7 +127,7 @@ export default function UnitFourPage() {
           </div>
         </section>
 
-        {/* Research and References */}
+      
         <section className="references-section">
           <h2>Research & References</h2>
 
