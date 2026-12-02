@@ -156,7 +156,7 @@ export default function UnitTwoPage() {
   {/* Maturity Stages */}
   <div className="maturity-section">
 
-    <h2>Understanding Maturity</h2>
+    <h2>Maturity</h2>
 
     <div className="maturity-container">
 
