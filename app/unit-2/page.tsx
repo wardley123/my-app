@@ -164,12 +164,8 @@ export default function UnitTwoPage() {
         <h3>Rejection Maturity</h3>
 
         <p>
-          Some young parrots remain dependent on
-          their parents for an extended period.
-          This can delay the development of
-          independence as they continue relying
-          on their family for food, care, and
-          protection.
+          However, there is a stage of development called “rejection maturity”; this is when they stay with their parents a year or longer after hatching from their eggs. Due to them basically being around their family for so long and having most things done for them, they refuse to gain independence and develop this “Peter Pan” complex. 
+
         </p>
       </div>
 
