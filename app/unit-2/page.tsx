@@ -173,11 +173,7 @@ export default function UnitTwoPage() {
         <h3>Behavioral Maturity</h3>
 
         <p>
-          During behavioral development, African
-          Grey Parrots become increasingly expressive.
-          Their vocalizations, sound mimicry,
-          social interactions, and cognitive
-          abilities become more noticeable.
+         The next stage in development is called behavioral maturity. This is the stage when the parrot starts to mature and additionally begins to vocalize and mimic sounds at a faster rate, and their intelligence begins to show off 
         </p>
       </div>
 
