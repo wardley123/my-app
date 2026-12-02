@@ -1,0 +1,208 @@
+
+.unit4-content {
+  background: #090909;
+  color: white;
+  min-height: 100vh;
+  padding: 80px 40px;
+  font-family: Arial, sans-serif;
+}
+
+.unit4-title {
+  color: #b6c8a5;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.unit4-intro {
+  max-width: 850px;
+  margin: 0 auto 70px;
+  text-align: center;
+  color: #ccc;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.unit4-content section {
+  max-width: 1100px;
+  margin: 0 auto 65px;
+}
+
+.unit4-content section h2 {
+  color: #b6c8a5;
+  font-size: 1.9rem;
+  margin-bottom: 20px;
+}
+
+.unit4-content section p {
+  color: #d0d0d0;
+  line-height: 1.8;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.unit4-number {
+  display: inline-block;
+  color: #b6c8a5;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+
+/* Population */
+
+.population-section {
+  background: #151a15;
+  border-left: 4px solid #b6c8a5;
+  padding: 35px;
+  border-radius: 10px;
+}
+
+/* Conservation */
+
+.conservation-section {
+  padding: 20px 0;
+}
+
+.conservation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.conservation-card {
+  background: #151a15;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #354235;
+  transition: transform 0.2s ease;
+}
+
+.conservation-card:hover {
+  transform: translateY(-5px);
+}
+
+.conservation-card h3 {
+  color: #b6c8a5;
+  margin-bottom: 15px;
+}
+
+/* Long-term effects */
+
+.longterm-section {
+  background: #151a15;
+  padding: 35px;
+  border-radius: 10px;
+  border: 1px solid #354235;
+}
+
+/* Food web */
+
+.foodweb-section {
+  padding: 20px 0;
+}
+
+.foodweb-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 35px 0;
+}
+
+.foodweb-item {
+  background: #151a15;
+  border: 1px solid #354235;
+  border-radius: 10px;
+  padding: 25px 15px;
+  text-align: center;
+  flex: 1;
+  min-height: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.foodweb-item h3 {
+  color: #b6c8a5;
+  margin-bottom: 10px;
+}
+
+.foodweb-item p {
+  font-size: 0.9rem !important;
+}
+
+.parrot-item {
+  border: 2px solid #b6c8a5;
+}
+
+.foodweb-arrow {
+  color: #b6c8a5;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.energy-card {
+  background: #151a15;
+  padding: 30px;
+  border-radius: 10px;
+  margin-top: 40px;
+}
+
+/* References */
+
+.unit4-content .references-section {
+  background: #151a15;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #354235;
+}
+
+.references-list {
+  padding-left: 25px;
+}
+
+.references-list li {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.references-list a {
+  color: #b6c8a5;
+  text-decoration: none;
+}
+
+.references-list a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  .unit4-content {
+    padding: 50px 20px;
+  }
+
+  .conservation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .foodweb-flow {
+    flex-direction: column;
+  }
+
+  .foodweb-item {
+    width: 100%;
+  }
+
+  .foodweb-arrow {
+    transform: rotate(90deg);
+  }
+
+  .unit4-title {
+    font-size: 2rem;
+  }
+}

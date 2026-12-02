@@ -33,28 +33,6 @@ export default function UnitTwoPage() {
           </div>
         </section>
 
-        {/* Grizzles */}
-        <section className="mutation-row">
-          <Image
-            src="/images/grizzles.jpg"
-            alt="Grey parrot with grizzle feather mutation"
-            width={250}
-            height={200}
-            className="mutation-image"
-          />
-
-          <div className="mutation-text">
-            <h2>Grizzles</h2>
-            <p>
-              Unlike red and pink feathers, grizzles are patches of red/pink feathers that appear on the parrot and not the whole feather.
-               But the inheritance pattern and molecular mechanism of the grizzle mutation have not been reliably established. 
-               Just like the red and pink feathers, there is not a real explanation;
-                one hypothesis scientists have is that differences in pigment may cause the melanin in the feathers, 
-               and the grizzles may be caused by pigment deposition.
-
-            </p>
-          </div>
-        </section>
 
         {/* Albino */}
         <section className="mutation-row">
@@ -82,10 +60,6 @@ export default function UnitTwoPage() {
 
   <h1>Growth & Development</h1>
 
-  <p className="growth-subtitle">
-    Understanding how African Grey Parrots develop
-    from hatchlings into independent birds.
-  </p>
 
   <div className="growth-timeline">
 

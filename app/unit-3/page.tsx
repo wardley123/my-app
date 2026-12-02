@@ -142,13 +142,6 @@ export default function UnitThreePage() {
             Inherited vs. Learned Traits
           </h2>
 
-          <p className="inheritance-subtitle">
-            Not every characteristic of an African Grey
-            Parrot develops in the same way. Some traits
-            are influenced by genetics, while others
-            develop through experience and interaction
-            with the environment.
-          </p>
 
           <div className="inheritance-grid">
 

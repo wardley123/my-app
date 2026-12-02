@@ -148,7 +148,7 @@
 .inheritance-card {
   background: #151a15;
   border: 1px solid #303830;
-  border-left: 5px solid #849b70;
+  border-left: 5px solid black;
   border-radius: 12px;
   padding: 25px;
 }
